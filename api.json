@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-01T22:46:18.017Z",
+  "updated_at": "2026-12-01T23:01:24.779Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": true,
@@ -40,15 +40,15 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $59,685（+1.1%） · ETH $1,655（-0.0%）",
+    "行情：BTC $59,902（+1.0%） · ETH $1,665（+0.3%）",
     "【The Block】Coinbase、Bitget等对Anthropic的量子研究做出反应…",
-    "【Cointelegraph】美联储的鲍曼警告称，稳定币监管规则可能无法在《GENIUS法案》的生效日期前出台",
-    "【Decrypt】据《纽约时报》报道，币安留用了一名与毒贩有关的资金转移高管超过一年时间",
+    "【Cointelegraph】以下是今天加密货币领域发生的事情",
+    "【Decrypt】据《纽约时报》报道，币安留用了一名与毒贩有关的资金转移高管长达一年多时间",
     "【The Block】Binance根据与64亿美元黑客事件相关的法院命令，对数千个比特币地址进行了“撒尘”处理",
-    "【Cointelegraph】币安承认因可疑转账而延迟解雇高管",
+    "【Cointelegraph】美联储的鲍曼警告称，稳定币监管规则可能无法在《GENIUS法案》的生效日期前出台",
     "【Decrypt】Anthropic找到了破解加密技术的方法。但为什么没有人感到恐慌？",
-    "【The Block】富达确认Hyperliquid Fund信托备案，对现货HYPE ETF计划保持沉默",
-    "【Cointelegraph】CFTC新任主席，旧有障碍：两党领导层能否为加密货币带来希望？"
+    "【The Block】富达确认Hyperliquid基金信托备案，对现货HYPE ETF计划保持沉默",
+    "【Cointelegraph】币安承认因可疑转账而延迟解雇高管"
   ],
   "tech": [
     "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
@@ -80,10 +80,10 @@
     "美国法官告诫“几乎完全依赖”实时使用人工智能的律师"
   ],
   "military": [
-    "【路透社】特朗普表示，土耳其已同意放弃俄罗斯S-400防空系统",
+    "【路透社】特朗普称土耳其同意弃用俄罗斯S-400防空导弹系统",
     "【防务新闻】北约新成立的北极部队与芬兰部队举行首次演习",
     "【战区】可由战斗机携带的中国鹰击-21E/S空射弹道导弹亮相",
-    "【半岛电视台】美国倡导团体就加沙问题和制裁问题向国际刑事法院举报特朗普和鲁比奥",
+    "【半岛电视台】美国倡导团体就加沙问题和制裁问题将特朗普和鲁比奥告上国际刑事法院",
     "【路透社】联合国调查称，以色列在黎巴嫩犯下了谋杀和强迫转移的战争罪行",
     "【防务新闻】美国军队对英国皇家空军莱肯希思基地发生的未经授权的无人机活动做出回应",
     "【战区】波音MQ-28“幽灵蝙蝠”投下首枚空对地武器",
@@ -92,13 +92,13 @@
   "ghTrending": [
     "【模型推理】alesha-pro/llm.asm ★4.6k — Qwen3-0.6B 推理（12 KB）、裸机可引导操作系统（22 KB）…",
     "【3D·空间】nexu-io/opengame ★4.5k — 超级游戏代理——借助 AI 发布您的第一款 10 万美元的游戏…",
-    "【其他】Reukix/Reloc ★4.5k — iOS 配件级位置模拟器（iAP2/MFi-v3/NMEA）",
-    "【3D·空间】readmet3xt-lab/foxhound ★2.7k — 一种兼容层，可在 Windows 上运行 Xbox Series (GDK) 可执行文件…",
+    "【其他】Reukix/Reloc ★4.5k — iOS 配件级位置模拟器 (iAP2/MFi-v3/NMEA)",
+    "【3D·空间】readmet3xt-lab/foxhound ★2.8k — 一种兼容层，可在 Windows 上运行 Xbox Series (GDK) 可执行文件…",
     "【Agent】sol1560/Captae ★1.7k — 适用于 macOS、Windows 和 Linux 的本地媒体下载器和媒体库…",
     "【开发工具】beautifulrem/tdl-next ★1.5k — 一款用 Rust 编写的快速、可断点续传的 Telegram 下载器、上传器和导出器…",
     "【实用工具】Nwflower/Reims-Go ★1.4k — Portable GPU-accelerated macOS VM launcher for Windows…",
     "【其他】lsernau/grh-lean ★1.3k — 广义黎曼猜想的简短 Lean 4 证明",
-    "【图像·视频】baidu/Unlimited-SVG ★1.2k — 无限的 SVG 作品：描摹——将视觉世界投射到 SVG-Anything 中",
+    "【图像·视频】baidu/Unlimited-SVG ★1.2k — 无限的 SVG 作品：描摹开启——将视觉世界投射到 SVG-Anything 中",
     "【实用工具】dazacode/vilauncher ★905 — VILauncher：安装、更新和游玩社区游戏项目。您需要自带游戏版本。"
   ]
 }
