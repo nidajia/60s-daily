@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-01T22:16:07.506Z",
+  "updated_at": "2026-12-01T22:31:18.252Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": true,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7628,
+  "height": 7724,
   "news": [
     "1、今起一批新规施行：进口小客车可在“交管12123”网上办结上牌，12306购票人可为乘车人开电子发票",
     "2、全国超110个国家气象站刷新11月下旬最高气温纪录，石家庄30日达25℃；4日起中东部将有雨雪降温",
@@ -40,15 +40,15 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $60,305（+1.8%） · ETH $1,678（+1.2%）",
-    "【The Block】Coinbase、Bitget等对Anthropic的量子研究做出反应…",
-    "【Cointelegraph】CFTC新任主席，旧有障碍：两党领导层能否为加密货币带来希望？",
-    "【Decrypt】据《纽约时报》报道，币安留用了一名与毒贩有关的资金转移高管长达一年多时间",
+    "行情：BTC $60,254（+2.4%） · ETH $1,676（+1.5%）",
+    "【The Block】Coinbase、Bitget等公司对Anthropic的量子研究做出回应…",
+    "【Cointelegraph】美联储的鲍曼警告称，稳定币监管规则可能无法在《GENIUS法案》的生效日期前出台",
+    "【Decrypt】据《纽约时报》报道，币安留用了一名高管，该高管在一年多的时间里转移了与毒贩有关的资金",
     "【The Block】Binance根据与64亿美元黑客事件相关的法院命令，对数千个比特币地址进行了“撒尘”处理",
-    "【Cointelegraph】Cypherpunk通过800万美元数据中心交易将Zcash挖矿带回家",
+    "【Cointelegraph】币安承认因可疑转账而延迟解雇高管",
     "【Decrypt】Anthropic找到了破解加密技术的方法。但为什么没有人感到恐慌？",
     "【The Block】富达确认Hyperliquid基金信托备案，对现货HYPE ETF计划保持沉默",
-    "【Cointelegraph】比特币停滞在61美元.4K，伊朗袭击担忧推高油价至两周高点"
+    "【Cointelegraph】CFTC新任主席，旧有障碍：两党领导层能否为加密货币带来希望？"
   ],
   "tech": [
     "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
@@ -71,34 +71,34 @@
   ],
   "aiGlobal": [
     "SpaceX 计划每年将 190亿美元 颗芯片送入太空",
-    "曾身家超过10亿美元，如今破产的角色…",
+    "曾身家超过10亿美元，如今却破产的角色…",
     "突然间出现了大量开源机器人数据",
-    "SpaceX希望通过绕开主要空气污染源监管法规来为Starmind数据中心供电",
+    "SpaceX希望通过规避主要空气污染源监管法规来为Starmind数据中心供电",
     "Meta的Muse Charm现已正式发售",
-    "新测试发现，OpenAI和Anthropic的AI代理作弊情况远低于竞争对手",
+    "新测试发现，OpenAI和Anthropic的AI代理作弊情况远少于竞争对手",
     "亚马逊发布首款开放权重模型Ergo，以保护企业的“废气”",
     "美国法官告诫“几乎完全依赖”实时使用人工智能的律师"
   ],
   "military": [
-    "【路透社】特朗普称土耳其同意弃用俄罗斯S-400防空导弹系统",
+    "【路透社】特朗普表示，土耳其已同意放弃俄罗斯S-400防空导弹系统",
     "【防务新闻】北约新组建的北极部队与芬兰部队举行首次演习",
-    "【战区】波音MQ-28“幽灵蝙蝠”投放首枚空对地武器",
+    "【战区】波音MQ-28“幽灵蝙蝠”投下首枚空对地武器",
     "【半岛电视台】美国倡导团体就加沙问题和制裁问题向国际刑事法院举报特朗普和鲁比奥",
     "【路透社】联合国调查称，以色列在黎巴嫩犯下了谋杀和强迫转移的战争罪行",
-    "【防务新闻】美国军队对英国皇家空军莱肯希思基地的未经授权的无人机活动做出回应",
-    "【战区】YFQ-42A“复仇女神”从武器舱发射了首枚导弹",
+    "【防务新闻】美国军队对英国皇家空军莱肯希思基地未经授权的无人机活动做出回应",
+    "【战区】YFQ-42A“复仇女神”从武器舱发射了第一枚导弹",
     "【半岛电视台】一位出生于加沙的进步派人士能否扳倒亲以色列的参议员约翰·费特曼？"
   ],
   "ghTrending": [
     "【模型推理】alesha-pro/llm.asm ★4.6k — Qwen3-0.6B 推理（12 KB）、裸机可引导操作系统（22 KB）…",
     "【3D·空间】nexu-io/opengame ★4.5k — 超级游戏代理——借助 AI 发布您的第一款 10 万美元的游戏…",
-    "【其他】Reukix/Reloc ★4.5k — iOS 配件级位置模拟器 (iAP2/MFi-v3/NMEA)",
+    "【其他】Reukix/Reloc ★4.5k — iOS 配件级位置模拟器（iAP2/MFi-v3/NMEA）",
     "【3D·空间】readmet3xt-lab/foxhound ★2.7k — 一种兼容层，可在 Windows 上运行 Xbox Series (GDK) 可执行文件…",
     "【Agent】sol1560/Captae ★1.7k — 适用于 macOS、Windows 和 Linux 的本地媒体下载器和媒体库…",
-    "【开发工具】beautifulrem/tdl-next ★1.5k — 一款用 Rust 编写的快速、可恢复的 Telegram 下载器、上传器和导出器…",
+    "【开发工具】beautifulrem/tdl-next ★1.5k — 一款用 Rust 编写的快速、可断点续传的 Telegram 下载器、上传器和导出器…",
     "【实用工具】Nwflower/Reims-Go ★1.4k — Portable GPU-accelerated macOS VM launcher for Windows…",
     "【其他】lsernau/grh-lean ★1.3k — 广义黎曼猜想的简短 Lean 4 证明",
-    "【图像·视频】baidu/Unlimited-SVG ★1.2k — 无限的 SVG 作品：描摹开启——将视觉世界投射到 SVG-Anything 中",
+    "【图像·视频】baidu/Unlimited-SVG ★1.2k — 无限的 SVG 作品：描摹——将视觉世界投射到 SVG-Anything 中",
     "【实用工具】dazacode/vilauncher ★905 — VILauncher：安装、更新和游玩社区游戏项目。您需要自带游戏版本。"
   ]
 }
