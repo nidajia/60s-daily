@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-06T23:46:05.681Z",
+  "updated_at": "2026-12-07T00:01:20.714Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": true,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7446,
+  "height": 7398,
   "news": [
     "1、沈海高速福鼎吉坑隧道5日货车起火，后方客车26人死亡、10人受伤，国务院安委会挂牌督办",
     "2、国家航天局：天问二号5日11时59分对小行星2016HO3完成首次采样并复飞，成功获取样品",
@@ -40,15 +40,15 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $46,442（+8.1%） · ETH $1,435（+8.3%）",
-    "【The Block】Saylor表示比特币仍能抵御量子威胁，并暗示将采取BTC购买策略",
-    "【Cointelegraph】加密货币反击！人工智能是否发现了美国国家安全局的秘密后门？Hodler’s",
+    "行情：BTC $46,411（+7.6%） · ETH $1,430（+7.4%）",
+    "【The Block】Saylor表示，比特币仍能抵御量子威胁，并暗示将采取购买比特币的策略",
+    "【Cointelegraph】以太坊基金会表示，Tornado Cash背后的加密技术“不再值得信赖”",
     "【Decrypt】这个由a16z支持的项目表示，它现在就能用一台笔记本电脑保护比特币免受量子攻击",
     "【The Block】美国国家安全局正在考虑对人工智能驱动的加密技术研究施加限制，因为谷歌…",
-    "【Cointelegraph】以下是今天加密货币领域发生的事情",
-    "【Decrypt】以太坊基金会指出BN254漏洞，Tornado Cash用户被告知“冷静地”提款",
-    "【The Block】Vitalik Buterin表示，以太坊验证者背后的加密技术“不再那么安全”",
-    "【Cointelegraph】法国的DeFi责任提案可能让平台承担费用"
+    "【Cointelegraph】加密货币反击！人工智能是否发现了美国国家安全局的秘密后门？Hodler’s",
+    "【Decrypt】以太坊基金会指出BN254漏洞，Tornado Cash用户被告知“冷静地”提现资金",
+    "【The Block】Vitalik Buterin表示，以太坊验证者背后的加密技术“不再是绝对安全的”",
+    "【Cointelegraph】以下是今天加密货币领域发生的事情"
   ],
   "tech": [
     "SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师",
@@ -72,35 +72,35 @@
     "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了"
   ],
   "aiGlobal": [
-    "氛围编码初创公司Anything在达到1亿美元估值一年后关闭其AI应用构建器…",
-    "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛批”",
-    "总检察长托德·布兰奇（Todd Blanche）认为英伟达没有犯下任何罪行",
-    "Pangram首席执行官表示，我们不应“假装”其AI检测器“万无一失”",
+    "初创公司Anything在达到1亿美元估值一年后关闭其AI应用生成器…",
+    "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛殴”",
+    "总检察长Todd Blanche认为Nvidia没有犯下任何罪行",
+    "Pangram首席执行官表示，我们不应“假装”其人工智能检测器“万无一失”",
     "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
     "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
     "Jensen Huang 不记得了",
     "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。"
   ],
   "military": [
-    "【彭博社】乌克兰陆军司令表示，阵亡和失踪的官兵人数减少了25%",
-    "【防务新闻】美国F-16战机在伊朗附近坠毁，飞行员被无人艇救起",
+    "【防务新闻】美国F-16战机在伊朗附近坠毁，飞行员被无人驾驶船只救起",
     "【战区】美国太平洋地区最高指挥官披露中国轨道导弹拦截试验的新细节",
-    "【半岛电视台】胡塞武装无人机袭击利雅得地标性大厦",
-    "【路透社】美国军方称，另一架美国飞机在霍尔木兹海峡附近击落了美国F-16战斗机。",
-    "【防务新闻】美国陆军将在新武器的支出中优先考虑即插即用功能",
-    "【战区】F-16战斗机在霍尔木兹海峡坠毁，飞行员被无人驾驶船只救起（更新）",
-    "【半岛电视台】美国参议员查克·舒默宣布将于2028年大选后退休"
+    "【半岛电视台】胡塞武装无人机袭击利雅得地标性塔楼",
+    "【防务新闻】美国陆军将在新武器的采购中优先考虑即插即用功能",
+    "【战区】F-16战斗机在霍尔木兹海峡坠毁后，飞行员被无人驾驶船只救起（更新）",
+    "【半岛电视台】美国参议员查克·舒默宣布将于2028年大选后退休",
+    "【防务新闻】随着与欧洲的紧张局势加剧，俄罗斯在芬兰附近扩建军事基地",
+    "【战区】据报道，这颗中国卫星刚刚发射了一枚天基反导弹拦截器"
   ],
   "ghTrending": [
-    "【3D·空间】wrong-nebula/forma ★11.2k — 专为AI代理构建的无界面Blender的1.2 MB纯Rust重写版——3D B-rep建模引擎、CLI…",
+    "【3D·空间】wrong-nebula/forma ★11.2k — 专为 AI 代理打造的无界面 Blender 1.2 MB 纯 Rust 重写版——3D B-rep 建模引擎、CLI…",
     "【其他】mxhm11cr/WSM ★4.4k — 在 Windows 桌面上运行 macOS 应用程序，具备后台运行时和集成的应用程序窗口。",
-    "【Agent】openai/mcpfs ★2.5k — MCP 文件系统工具",
-    "【模型推理】luka0x12/Lyra ★1.7k — 一个仅包含解码器的 326M 参数 Transformer，使用单块 RTX 3060 Ti 从零开始…",
-    "【Agent】ibelick/skills ★1.7k — 与代理商合作开展业务。",
+    "【Agent】openai/mcpfs ★2.6k — MCP 文件系统工具",
+    "【模型推理】luka0x12/Lyra ★1.7k — 一个 326M 参数的纯解码器 Transformer…",
     "【3D·空间】okimesem1983/blender-ai-mcp-addon ★1.6k — 适用于 Blender 的 AI 助手和 MCP 服务器：可视化聊天、场景工具、多代理工作流…",
     "【其他】RX-003/g1-multiline-research ★960 — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-    "【模型推理】antfu/img-auto-parallax ★931 — 一款即插即用的 WebComponent，可直接在设备上为任何照片增添深度和视差效果，让照片栩栩如生。",
-    "【开发工具】VRonGitHub/RustCord ★631 — 使用 Rust 编写的适用于 Windows、Linux 和 macOS 的轻量级原生 Discord 客户端…",
-    "【开发工具】vercel-labs/tui ★509 — TypeScript 编写的快速终端应用，编译为原生应用"
+    "【Agent】xikhar/pixelcore ★794 — 用于制作像素艺术游戏和动画的 Agent 技能",
+    "【模型推理】DimitriFourny/vibeOS ★761 — 使用 Rust 从头编写的 arm64 操作系统，带桌面，完全由 LLM 编写。零依赖，739 KiB 内核。",
+    "【开发工具】VRonGitHub/RustCord ★630 — 使用 Rust 编写的轻量级原生 Discord 客户端，适用于 Windows、Linux 和 macOS…",
+    "【开发工具】vercel-labs/tui ★510 — TypeScript 编写的快速终端应用，编译为原生应用"
   ]
 }
