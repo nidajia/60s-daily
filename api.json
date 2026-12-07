@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T01:01:41.214Z",
+  "updated_at": "2026-12-07T01:16:36.657Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": true,
@@ -40,15 +40,15 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $46,056（+6.6%） · ETH $1,426（+6.8%）",
+    "行情：BTC $46,360（+6.8%） · ETH $1,436（+6.8%）",
     "【The Block】Saylor says Bitcoin remains secure against quantum threats…",
-    "【Cointelegraph】Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+    "【Cointelegraph】NSA mulls restrictions on AI-powered cryptography research: Reuters",
     "【Decrypt】This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Tod…",
-    "【The Block】NSA weighs restrictions on AI-powered cryptography research as Google…",
-    "【Cointelegraph】Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "【Cointelegraph】Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
     "【Decrypt】Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Fl…",
     "【The Block】Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer…",
-    "【Cointelegraph】Here’s what happened in crypto today"
+    "【Cointelegraph】Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "【Decrypt】AI-Found Cryptography Weaknesses Not an 'Immediate Threat…"
   ],
   "tech": [
     "SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师",
@@ -84,11 +84,11 @@
     "【路透社】Revenue at China military firms turns the corner after corruption crackdown",
     "【防务新闻】US F-16 goes down near Iran, pilot rescued by drone boat",
     "【战区】New Details On China’s Orbital Missile Interceptor Test From America’s Top C…",
-    "【半岛电视台】Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+    "【半岛电视台】US military launches another boat strike in Caribbean Sea, killing two",
     "【彭博社】Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
     "【防务新闻】US Army to prioritize plug-and-play features in spending on new weapons",
     "【战区】F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Upda…",
-    "【半岛电视台】Houthi drone strikes iconic Riyadh tower"
+    "【半岛电视台】Iran war live: US says F-16 downed near Hormuz hit by another US aircraft"
   ],
   "ghTrending": [
     "【3D·空间】wrong-nebula/forma ★11.3k — A 1…",
@@ -96,10 +96,10 @@
     "【Agent】openai/mcpfs ★2.6k — MCP Filesystem Tools",
     "【模型推理】luka0x12/Lyra ★1.7k — A 326M-parameter decoder-only Transformer trained from scratch…",
     "【3D·空间】okimesem1983/blender-ai-mcp-addon ★1.6k — AI assistant and MCP server for Blender: visual chat…",
-    "【其他】RX-003/g1-multiline-research ★962 — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-    "【Agent】xikhar/pixelcore ★808 — An Agent Skill for making pixel art games and animations",
+    "【其他】RX-003/g1-multiline-research ★963 — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+    "【Agent】xikhar/pixelcore ★812 — An Agent Skill for making pixel art games and animations",
     "【模型推理】DimitriFourny/vibeOS ★768 — From-scratch arm64 OS in Rust with a desktop…",
-    "【开发工具】VRonGitHub/RustCord ★633 — Lightweight native Discord client for Windows…",
-    "【开发工具】vercel-labs/tui ★511 — Fast terminal apps in TypeScript, compiled to native"
+    "【开发工具】VRonGitHub/RustCord ★634 — Lightweight native Discord client for Windows…",
+    "【开发工具】vercel-labs/tui ★512 — Fast terminal apps in TypeScript, compiled to native"
   ]
 }
