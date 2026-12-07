@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T00:16:36.459Z",
+  "updated_at": "2026-12-07T00:31:19.355Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": true,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7638,
+  "height": 7342,
   "news": [
     "1、沈海高速福鼎吉坑隧道5日货车起火，后方客车26人死亡、10人受伤，国务院安委会挂牌督办",
     "2、国家航天局：天问二号5日11时59分对小行星2016HO3完成首次采样并复飞，成功获取样品",
@@ -40,15 +40,15 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $46,518（+7.4%） · ETH $1,431（+6.9%）",
-    "【The Block】Saylor says Bitcoin remains secure against quantum threats…",
-    "【Cointelegraph】Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-    "【Decrypt】This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Tod…",
-    "【The Block】NSA weighs restrictions on AI-powered cryptography research as Google…",
-    "【Cointelegraph】Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-    "【Decrypt】Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Fl…",
-    "【The Block】Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer…",
-    "【Cointelegraph】Here’s what happened in crypto today"
+    "行情：BTC $46,493（+7.5%） · ETH $1,432（+7.0%）",
+    "【The Block】Saylor表示比特币仍能抵御量子威胁，并暗示将采取策略性购买比特币",
+    "【Cointelegraph】以太坊基金会表示，Tornado Cash背后的加密技术“不再值得信赖”",
+    "【Decrypt】这个由a16z支持的项目表示，它现在就能用一台笔记本电脑保护比特币免受量子攻击",
+    "【The Block】美国国家安全局正在考虑对人工智能驱动的加密技术研究施加限制，因为谷歌…",
+    "【Cointelegraph】加密货币反击！人工智能是否发现了美国国家安全局的秘密后门？Hodler’s",
+    "【Decrypt】以太坊基金会指出BN254漏洞，Tornado Cash用户被告知“冷静地”提款",
+    "【The Block】Vitalik Buterin表示，以太坊验证者背后的加密技术“不再那么安全”",
+    "【Cointelegraph】以下是今天加密货币领域发生的事情"
   ],
   "tech": [
     "SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师",
@@ -57,8 +57,7 @@
     "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
     "小鹏：预计 2027 年 1 月高阶通用人形机器人进入硬件量产阶段",
     "美国纽约州 High NA EUV 光刻中心正式启动研发活动",
-    "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
-    "摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练"
+    "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心"
   ],
   "aiNews": [
     "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
@@ -72,35 +71,35 @@
     "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了"
   ],
   "aiGlobal": [
-    "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuatio…",
-    "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "Jensen Huang does not recall",
-    "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+    "初创公司Anything在达到1亿美元估值一年后关闭其AI应用构建器…",
+    "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛斥”",
+    "总检察长Todd Blanche认为Nvidia没有犯下任何罪行",
+    "Pangram首席执行官表示，我们不应“假装”其AI检测器“万无一失”",
+    "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
+    "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
+    "Jensen Huang 不记得了",
+    "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。"
   ],
   "military": [
-    "【彭博社】Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%",
-    "【防务新闻】US F-16 goes down near Iran, pilot rescued by drone boat",
-    "【战区】New Details On China’s Orbital Missile Interceptor Test From America’s Top C…",
-    "【半岛电视台】Houthi drone strikes iconic Riyadh tower",
-    "【路透社】Another American aircraft brought down US F-16 jet near Strait of Hormuz…",
-    "【防务新闻】US Army to prioritize plug-and-play features in spending on new weapons",
-    "【战区】F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Upda…",
-    "【半岛电视台】US Senator Chuck Schumer announces his retirement after 2028 election"
+    "【防务新闻】美国F-16战机在伊朗附近坠毁，飞行员被无人驾驶艇救起",
+    "【战区】美国太平洋地区最高指挥官披露中国轨道导弹拦截试验的新细节",
+    "【半岛电视台】伊朗战争直播：美国称一架F-16战斗机在霍尔木兹附近被另一架美国飞机击落",
+    "【防务新闻】美国陆军将优先考虑在新武器的支出中采用即插即用功能",
+    "【战区】F-16战斗机在霍尔木兹海峡坠毁后，飞行员被无人驾驶船只救起（更新）",
+    "【半岛电视台】胡塞武装无人机袭击利雅得地标性塔楼",
+    "【防务新闻】随着与欧洲的紧张局势加剧，俄罗斯在芬兰附近扩建军事基地",
+    "【战区】据报道，这颗中国卫星刚刚发射了一枚天基反导弹拦截器"
   ],
   "ghTrending": [
-    "【3D·空间】wrong-nebula/forma ★11.2k — A 1…",
-    "【其他】mxhm11cr/WSM ★4.4k — Run macOS applications on your Windows desktop…",
-    "【Agent】openai/mcpfs ★2.6k — MCP Filesystem Tools",
-    "【模型推理】luka0x12/Lyra ★1.7k — A 326M-parameter decoder-only Transformer trained from scratch…",
-    "【3D·空间】okimesem1983/blender-ai-mcp-addon ★1.6k — AI assistant and MCP server for Blender: visual chat…",
+    "【3D·空间】wrong-nebula/forma ★11.2k — 专为 AI 代理打造的无界面 Blender 1.2 MB 纯 Rust 重写版——3D B-rep 建模引擎、CLI…",
+    "【其他】mxhm11cr/WSM ★4.5k — 在 Windows 桌面上运行 macOS 应用程序，具有后台运行时和集成的应用程序窗口。",
+    "【Agent】openai/mcpfs ★2.6k — MCP 文件系统工具",
+    "【模型推理】luka0x12/Lyra ★1.7k — 一个 326M 参数的纯解码器 Transformer…",
+    "【3D·空间】okimesem1983/blender-ai-mcp-addon ★1.6k — 适用于 Blender 的 AI 助手和 MCP 服务器：可视化聊天、场景工具、多代理工作流…",
     "【其他】RX-003/g1-multiline-research ★960 — Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-    "【Agent】xikhar/pixelcore ★797 — An Agent Skill for making pixel art games and animations",
-    "【模型推理】DimitriFourny/vibeOS ★762 — From-scratch arm64 OS in Rust with a desktop…",
-    "【开发工具】VRonGitHub/RustCord ★631 — Lightweight native Discord client for Windows…",
-    "【开发工具】vercel-labs/tui ★511 — Fast terminal apps in TypeScript, compiled to native"
+    "【Agent】xikhar/pixelcore ★800 — 用于制作像素艺术游戏和动画的 Agent 技能",
+    "【模型推理】DimitriFourny/vibeOS ★764 — 使用 Rust 从头编写的 arm64 操作系统，带桌面，完全由大语言模型编写。零依赖，739 KiB 内核。",
+    "【开发工具】VRonGitHub/RustCord ★632 — 使用 Rust 编写的轻量级原生 Discord 客户端，适用于 Windows、Linux 和 macOS…",
+    "【开发工具】vercel-labs/tui ★511 — TypeScript 编写的快速终端应用，编译为原生应用"
   ]
 }
