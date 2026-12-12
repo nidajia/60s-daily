@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-12T22:01:15.149Z",
+  "updated_at": "2026-12-12T22:16:09.531Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": true,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7628,
+  "height": 7388,
   "news": [
     "1、国家统计局：2026年全国粮食总产量14447亿斤，比上年增加149亿斤，增长1.0%",
     "2、浙江宁波北仑一厂房10日下午起火，致3死33伤，起火原因正在调查，相关企业涉事人员已被控制",
@@ -40,15 +40,15 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $48,009（+2.8%） · ETH $1,468（+1.7%）",
-    "【The Block】Bitcoin cryptographer says moving to new signature cryptography ‘has to be B…",
-    "【Cointelegraph】Here’s what happened in crypto today",
-    "【Decrypt】How AI Is Hunting Bugs in Crypto Code and Cryptography",
-    "【The Block】Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow…",
-    "【Cointelegraph】Coinbase chief Armstrong says crypto will become preferred currency of AI",
-    "【Decrypt】Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Cry…",
-    "【The Block】‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-    "【Cointelegraph】Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report"
+    "行情：BTC $48,013（+3.0%） · ETH $1,468（+1.9%）",
+    "【The Block】比特币密码学家表示，转向新的签名加密技术“必须是比特币的首要任务”",
+    "【Cointelegraph】以下是今天加密货币领域发生的事情",
+    "【Decrypt】人工智能如何在加密代码和密码学中寻找漏洞",
+    "【The Block】尽管周五出现亏损，但比特币ETF在5.71亿美元周度资金流入的推动下，结束了连续六周的资金流出",
+    "【Cointelegraph】Coinbase首席执行官阿姆斯特朗表示，加密货币将成为人工智能的首选货币",
+    "【Decrypt】受美元走强和美联储加息影响，比特币跌破4.6万美元",
+    "【The Block】“gg no re”：黑客在12秒内从Solana协议Hylo中窃取520万美元",
+    "【Cointelegraph】斯卡拉穆奇表示，比特币价格可能跌至低3万美元区间：报告"
   ],
   "tech": [
     "领克预告首款量产性能 SUV，配车顶激光雷达",
@@ -70,35 +70,35 @@
     "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」"
   ],
   "aiGlobal": [
-    "Google may have paused its work with data labeling startup Mercor",
-    "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "OpenAI reportedly sees major revenue slowdown",
-    "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "Jensen Huang had another bad day in Congress"
+    "谷歌可能已暂停与数据标注初创公司Mercor的合作",
+    "OpenAI和Anthropic的前安全内部人士向立法者求助，以期遏制前雇主",
+    "据报道，OpenAI的收入大幅放缓",
+    "Zoox联合创始人的最新项目是一款可变形的配送机器人",
+    "SpaceX 正在其数据中心周围建造一道 64 英尺高的墙。这能阻止投诉吗？",
+    "受SpaceX启发的热泵初创公司筹集3.2亿美元资金，用于冷却数据中心",
+    "性、毒品和安全审查：将人工智能国有化的难题",
+    "Jensen Huang 在国会又度过了糟糕的一天"
   ],
   "military": [
-    "【彭博社】Ukraine Says It Attacked Russian Plant Used for Missiles",
-    "【防务新闻】Adversary drone cooperation expands amid new, higher casualty numbers",
-    "【战区】Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace…",
-    "【半岛电视台】Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-    "【彭博社】Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
-    "【防务新闻】Troops’ pay raises outlined as Congress debates budget | Headlines",
-    "【战区】Ohio Subs…",
-    "【路透社】EU envoys agree new Russia sanctions…"
+    "【彭博社】乌克兰称其袭击了俄罗斯的导弹制造厂",
+    "【防务新闻】敌方无人机合作在新的、更高的伤亡人数中扩大",
+    "【战区】乌克兰武器制造商警告称，沙特阿拉伯正在“席卷”炮弹市场",
+    "【半岛电视台】特朗普敦促泽连斯基达成协议以结束乌克兰战争",
+    "【彭博社】参议院通过法案以避免政府停摆，推迟伊朗战争的争论",
+    "【防务新闻】国会辩论预算期间概述的军人加薪情况 | 头条新闻",
+    "【战区】俄亥俄级潜艇、E-6B喷气式飞机将编入全新海军舰队，该舰队完全专注于核威慑",
+    "【半岛电视台】也门亚丁海岸警卫队总部遭无人机袭击，造成四人死亡：当局消息"
   ],
   "ghTrending": [
-    "【其他】tiann/iDroid ★10k — Open an app. You're in iOS.",
-    "【3D·空间】skuza-oss/vodka ★5.6k — VODKA — high-performance Windows D3D12 Xbox Series compatibili…",
-    "【Agent】Misakago/langcore-live2d-studio ★2.9k — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banan…",
-    "【实用工具】anshpay/simbox ★2.8k — Run Apple's ecosystem at near-native speed on Linux…",
-    "【Agent】sai2fast/zword ★2.7k — The reverse engineering engine built for AI agents…",
-    "【模型推理】atomsprout/vphone-windows ★2.1k — Run full iOS as a windowed app on x86-64 Windows: an emulated…",
-    "【开发工具】anomalyco/tear ★1.6k — Deterministic simulation and model-based testing…",
-    "【其他】facebookresearch/universal-brain ★1.5k — Universal Brain Model: a single foundation model for EEG, MEG…",
-    "【3D·空间】liebridunin1973/meshmuse ★1.4k — AI assistant and MCP bridge for Blender: chat with a local or…",
-    "【图像·视频】MeshInfiltratorGuide/Lossless-Scaling-2026 ★1.4k — Lossless Scaling is a versatile application for resizing image…"
+    "【其他】tiann/iDroid ★10k — 打开一个应用。您正在使用 iOS 系统。",
+    "【3D·空间】skuza-oss/vodka ★5.6k — VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox Series 兼容层和桌面启动器…",
+    "【Agent】Misakago/langcore-live2d-studio ★2.9k — 适用于 LangCore 的 Zero-SDK WebGL2 Live2D Studio（47 部分 Nano Banana…",
+    "【实用工具】anshpay/simbox ★2.8k — 在 Linux 上以接近原生速度运行苹果生态系统，零虚拟机 iOS/iPadOS/watchOS/tvOS 27…",
+    "【Agent】sai2fast/zword ★2.7k — 专为AI代理构建的反向工程引擎。在几秒钟内反编译整个二进制文件…",
+    "【模型推理】atomsprout/vphone-windows ★2.1k — 在x86-64 Windows上以窗口化应用程序的形式运行完整的iOS：在QEMU上模拟的虚拟iPhone…",
+    "【开发工具】anomalyco/tear ★1.7k — 确定性模拟和基于模型的测试。验证您的代码。",
+    "【其他】facebookresearch/universal-brain ★1.5k — 通用大脑模型：适用于EEG、MEG、iEEG、fMRI和fNIRS的单一基础模型",
+    "【3D·空间】liebridunin1973/meshmuse ★1.4k — 适用于 Blender 的 AI 助手和 MCP 桥接：与本地或云端模型聊天，该模型可构建对象…",
+    "【图像·视频】MeshInfiltratorGuide/Lossless-Scaling-2026 ★1.4k — Lossless Scaling是一款多功能应用程序，可用于在不损失质量的情况下调整图像和视频的大小…"
   ]
 }
