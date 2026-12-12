@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-12T22:31:24.714Z",
+  "updated_at": "2026-12-12T22:46:18.848Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": true,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7628,
+  "height": 7676,
   "news": [
     "1、国家统计局：2026年全国粮食总产量14447亿斤，比上年增加149亿斤，增长1.0%",
     "2、浙江宁波北仑一厂房10日下午起火，致3死33伤，起火原因正在调查，相关企业涉事人员已被控制",
@@ -40,7 +40,7 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $48,140（+2.9%） · ETH $1,471（+1.8%）",
+    "行情：BTC $48,079（+2.7%） · ETH $1,470（+1.7%）",
     "【The Block】Bitcoin cryptographer says moving to new signature cryptography ‘has to be B…",
     "【Cointelegraph】Here’s what happened in crypto today",
     "【Decrypt】How AI Is Hunting Bugs in Crypto Code and Cryptography",
@@ -80,20 +80,20 @@
     "Jensen Huang had another bad day in Congress"
   ],
   "military": [
-    "【彭博社】Ukraine Says It Attacked Russian Plant Used for Missiles",
     "【防务新闻】Adversary drone cooperation expands amid new, higher casualty numbers",
     "【战区】Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace…",
     "【半岛电视台】Trump urges Zelenskyy to make deal to end Ukraine war",
-    "【彭博社】Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War",
     "【防务新闻】Troops’ pay raises outlined as Congress debates budget | Headlines",
     "【战区】Ohio Subs…",
-    "【半岛电视台】Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities"
+    "【半岛电视台】Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+    "【防务新闻】German parliament approves €3 billion in military purchases…",
+    "【战区】Frantic Chase For Source Of Drones Over Langley AFB Detailed In New Document…"
   ],
   "ghTrending": [
     "【其他】tiann/iDroid ★10k — Open an app. You're in iOS.",
     "【3D·空间】skuza-oss/vodka ★5.7k — VODKA — high-performance Windows D3D12 Xbox Series compatibili…",
     "【Agent】Misakago/langcore-live2d-studio ★2.9k — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banan…",
-    "【实用工具】anshpay/simbox ★2.8k — Run Apple's ecosystem at near-native speed on Linux…",
+    "【实用工具】anshpay/simbox ★2.9k — Run Apple's ecosystem at near-native speed on Linux…",
     "【Agent】sai2fast/zword ★2.7k — The reverse engineering engine built for AI agents…",
     "【模型推理】atomsprout/vphone-windows ★2.1k — Run full iOS as a windowed app on x86-64 Windows: an emulated…",
     "【开发工具】anomalyco/tear ★1.7k — Deterministic simulation and model-based testing…",
