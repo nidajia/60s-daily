@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-20T21:46:05.322Z",
+  "updated_at": "2026-12-20T21:50:02.614Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": false,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7348,
+  "height": 7444,
   "news": [
     "1、今日低温黄色预警持续：多地最低气温较常年同期偏低5℃以上，0℃线南压至广东北部、福建南部一带",
     "2、国家邮政局：前11个月快递业务量1869.9亿件、同比增3.5%，年内将突破2000亿件再创新高",
@@ -40,14 +40,14 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $46,309（-2.0%） · ETH $1,537（-1.7%）",
-    "【The Block】攻击者在doge.gay桥上铸造了200万亿枚假DOGE，并带着500万美元离场",
-    "【Cointelegraph】2026年霍德勒摘要：人工智能大灾难、比特币周期得到证实、特朗普胜过一切",
+    "行情：BTC $46,402（-1.9%） · ETH $1,539（-1.7%）",
+    "【The Block】Ondo已故创始人的母亲在争夺代币化公司控制权的诉讼中赢得特拉华州判决：华尔街日报",
+    "【Cointelegraph】《Hodler’s Digest 2026》：人工智能末日、比特币周期得到证实、特朗普胜过一切",
     "【Decrypt】朝鲜可以在几分钟内掏空一家加密货币交易所。但提现仍需数月时间",
-    "【The Block】比特币开发者就Hashstone量子升级发生分歧，Waystone的共同作者警告存在“系统性风险”",
+    "【The Block】攻击者在doge.gay桥上铸造了两千万亿枚假DOGE，并带着500万美元离去",
     "【Cointelegraph】以下是今天加密货币领域发生的事情",
-    "【Decrypt】Base和Arbitrum竞相在2027年前实现加密钱包的量子安全",
-    "【The Block】参议院确认了SEC和CFTC的委员人选，加密货币和预测市场监管即将到来",
+    "【Decrypt】Base和Arbitrum竞相在2027年前实现加密钱包的量子抗性",
+    "【The Block】比特币开发者就Hashstone量子升级发生分歧，Waystone联合作者警告存在“系统性风险”",
     "【Cointelegraph】以太坊钱包应在2027年实现量子安全，且无需转移资金"
   ],
   "tech": [
@@ -72,28 +72,28 @@
     "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线"
   ],
   "aiGlobal": [
+    "《沙丘》导演表示“电影中没有人工智能”",
     "美国参议院通过新的芯片出口管制法案",
     "蒂莫西·查拉梅在《周六夜现场》的结尾呼吁建立人工智能防护机制",
     "a16z的Martin Casado在人工智能领域取得了巨大成功，他正在打造自己的“西部世界”",
-    "美国联邦航空管理局（FAA）的举报人称，人工智能的推广让空中交通管制员感到“困惑和沮丧”",
+    "美国联邦航空管理局（FAA）的举报人称，人工智能的推广正让空中交通管制员感到“困惑和沮丧”",
     "Anthropic 是为了安全而限制人工智能研究，还是为了“削弱”竞争对手？",
-    "a16z明星人物Martin Casado谈论我们为何不应害怕人工智能安全灾难",
-    "EFF呼吁谷歌允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序",
-    "Anthropic希望放缓人工智能的发展步伐。华尔街则押注于加速发展。"
+    "a16z明星人物Martin Casado谈论我们为什么不应该害怕人工智能安全灾难",
+    "EFF呼吁谷歌允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序"
   ],
   "military": [
-    "【路透社】美国国防开支法案在参议院受阻，留待民主党控制的国会处理",
+    "【路透社】美国国防开支法案在参议院受阻，将留待由民主党控制的国会审议",
     "【防务新闻】L3Harris在10亿美元火箭发动机园区破土动工，国防法案陷入僵局",
-    "【战区】能消灭蜂群的高功率微波武器将首次部署至美国基地",
-    "【半岛电视台】耶路撒冷拉丁礼天主教宗主教在战火中的加沙主持圣诞节前弥撒",
+    "【战区】消灭蜂群的高功率微波武器将首次部署至美国基地",
+    "【半岛电视台】耶路撒冷拉丁礼天主教宗主教在战争中于加沙主持圣诞节前弥撒",
     "【路透社】《纽约时报》报道称，美国将俄罗斯军事情报总局与塞尔维亚工厂爆炸事件联系起来",
     "【防务新闻】乌克兰推出可让士兵看到拐角处情况的步枪瞄准镜",
-    "【战区】德国向美国海军出售新型护卫舰的竞标扩大，并纳入坦帕造船厂计划",
+    "【战区】德国向美国海军出售新型护卫舰的竞标扩大至坦帕造船厂计划",
     "【半岛电视台】美国参议院未能通过国防政策预算，65年连胜纪录或将终结"
   ],
   "ghTrending": [
-    "【其他】the-shop/mitnc ★11.6k — MIT + 无 CLAUDE 许可（MITNC-1.0）：适用于除 Anthropic…",
-    "【其他】jonathanmuller/NoModem ★7.4k — 5美元 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡…",
+    "【其他】the-shop/mitnc ★11.7k — MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic…",
+    "【其他】jonathanmuller/NoModem ★7.5k — 5美元 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡…",
     "【模型推理】SirilLM/siri-llm ★2.4k — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
     "【3D·空间】Bndrwe/bob ★2.3k — 面向 AI 代理的 3D 建模、光照和路径追踪。一个 1.1 MB 的文件，无依赖项。",
     "【图像·视频】ChipBeeRegister/Lossless-Scaling-2026 ★1.9k — Lossless Scaling是一款多功能应用程序，可用于在不损失质量的情况下调整图像和视频的大小…",
@@ -101,6 +101,6 @@
     "【Agent】xzx34/PaperDraw ★988 — PaperDraw 是一款用于绘制研究论文中的图表和表格的工具…",
     "【模型推理】TestingSpecialist999/Global-AI-API-Gateway-Rankings ★866 — 关键词…",
     "【图像·视频】naklecha/caramel-2 ★806 — Caramel-2，一款在您的MacBook上运行的语音模型",
-    "【Agent】A7s-AI/a7s-builder ★702 — 面向生产级产品的愿望驱动型编码——适用于 Cloudflare Workers、D1 的代理原生全栈构建器…"
+    "【Agent】A7s-AI/a7s-builder ★702 — 面向生产级产品的愿望驱动型编码——适用于 Cloudflare Workers、D1 的原生代理全栈构建器…"
   ]
 }
