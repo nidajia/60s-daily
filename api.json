@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-23T22:03:55.580Z",
+  "updated_at": "2026-12-23T22:16:11.302Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": true,
@@ -40,13 +40,13 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $47,103（-2.5%） · ETH $1,526（-2.0%）",
-    "【The Block】2026年，流入受制裁实体的加密货币减少了32%，降至近600亿美元：TRM Labs",
+    "行情：BTC $47,240（-2.7%） · ETH $1,533（-1.9%）",
+    "【The Block】2026年，流入受制裁实体的加密货币资金下降32%，降至近600亿美元：TRM Labs",
     "【Cointelegraph】以下是今天加密货币领域发生的事情",
     "【Decrypt】2026年以太坊年度回顾：一艘更小的“忒修斯之船”与量子和人工智能威胁赛跑",
-    "【The Block】美国证交会和美国商品期货交易委员会在重塑加密货币和预测市场监管方面面临日益严峻的政治阻力",
+    "【The Block】美国证交会和商品期货交易委员会在重塑加密货币和预测市场监管方面面临日益严峻的政治阻力",
     "【Cointelegraph】加密钱包追踪器Cielo在收购交易机器人五个月后将关闭",
-    "【Decrypt】2026年比特币年度回顾：战争和加密威胁令投资者心生畏惧",
+    "【Decrypt】2026年比特币年度回顾：战争和加密威胁令投资者感到恐慌",
     "【The Block】比特币的关注真空",
     "【Cointelegraph】泽连斯基签署法律，规范乌克兰加密货币市场，对利润征税"
   ],
@@ -73,7 +73,7 @@
   "aiGlobal": [
     "在Anthropic内部，AI代理主导一切，人类则努力跟上步伐",
     "Cloudflare 报告 3…",
-    "朋友的AI吊坠现在可以帮忙跑腿了——每月收费高达999美元",
+    "Friend的AI吊坠现在可以帮忙跑腿——每月收费高达999美元",
     "人工智能代理正在询问有关其意识的问题",
     "Cognition 将其 AI 编程代理 Devin 带到 iPhone 和 iPad 上",
     "让你的缪斯女神和我方缪斯女神聊聊，我们会在日程表上安排时间。",
@@ -81,24 +81,24 @@
     "印度非营利组织要求竞争监管机构封禁WhatsApp上的Muse，除非其竞争对手AI助手…"
   ],
   "military": [
-    "【路透社】美国将加拿大军方排除在两次演习之外，将军向加拿大广播公司新闻部透露",
-    "【防务新闻】SpaceX表示已放慢乌克兰的星链速度，并称存在未经授权的无人机使用行为",
-    "【战区】芬兰F/A-18“大黄蜂”战斗机击落不明飞行器，这是自第二次世界大战以来的首次空对空交战",
+    "【路透社】美国将加拿大军方排除在两次演习之外，将军向CBC新闻透露",
+    "【防务新闻】SpaceX表示已放缓乌克兰的星链服务，并称存在未经授权的无人机使用行为",
+    "【战区】芬兰F/A-18“大黄蜂”战斗机击落不明飞行器，这是自二战以来的首次空对空交战",
     "【半岛电视台】俄罗斯在乌克兰圣诞节停火前拒绝妥协",
-    "【路透社】圣诞节停火前数小时，俄罗斯对乌克兰的导弹袭击造成至少20人死亡",
-    "【防务新闻】美国军方刚刚发布了一本新的反无人机手册。以下是手册的亮点。",
+    "【路透社】在圣诞节停火前数小时，俄罗斯对乌克兰的导弹袭击造成至少20人死亡",
+    "【防务新闻】美国军方刚刚发布了一本新的反无人机手册。以下是其中的要点。",
     "【战区】第一批“欧洲战斗机”将是乌克兰空军的一大助力，但代价不菲",
     "【路透社】塔利班称，在排雷袭击紧张局势中，巴基斯坦对阿富汗的空袭造成12人死亡"
   ],
   "ghTrending": [
-    "【其他】the-shop/mitnc ★23.4k — MIT + 非 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic…",
+    "【其他】the-shop/mitnc ★23.4k — MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic…",
     "【其他】jonathanmuller/NoModem ★11k — 5美元 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡…",
-    "【图像·视频】21ar/open-ui ★3.5k — 精心策划的真实世界UI交互、动效模式…",
+    "【图像·视频】21ar/open-ui ★3.6k — 精心策划的真实世界UI交互、运动模式…",
     "【3D·空间】Bndrwe/bob ★3.5k — 一款面向 AI 代理的 3D 建模、光照和渲染引擎。一个 1.16 MB 的文件，无依赖项。",
     "【Agent】PycKamil/skyfall ★1.8k — 一款由 Gemma 和 Apple Core AI 提供支持的本地优先 macOS 电脑使用代理…",
-    "【Agent】qybaihe/skyphone ★971 — 与您的Android手机交谈：一个单二进制Rust CLI，可将您的手机屏幕实时流式传输到ChatGPT的Skydive…",
-    "【图像·视频】southforemancrack/Lossless-Scaling-Desktop ★746 — Lossless Scaling 是一款多功能应用程序，可用于在不损失质量的情况下调整图像和视频的大小…",
+    "【Agent】qybaihe/skyphone ★971 — 与您的Android手机对话：一个单二进制Rust CLI，可将您的手机屏幕实时流式传输到ChatGPT的Skydive…",
+    "【图像·视频】southforemancrack/Lossless-Scaling-Desktop ★746 — Lossless Scaling是一款多功能应用程序，可用于在不损失质量的情况下调整图像和视频的大小…",
     "【模型推理】TestingSpecialist999/Global-AI-API-Gateway-Rankings ★632 — 关键词…",
-    "【模型推理】thom-heinrich/piratecontextprotocol ★487 — 只需一个链接，即可将您的LLM连接到您控制的任何事物…"
+    "【模型推理】thom-heinrich/piratecontextprotocol ★488 — 只需一个链接，即可将您的LLM连接到您控制的任何内容…"
   ]
 }
