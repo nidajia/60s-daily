@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-24T21:31:25.976Z",
+  "updated_at": "2026-12-25T02:51:56.179Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": false,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7212,
+  "height": 7532,
   "news": [
     "1、12月25日起油价下调：92号汽油每升降0.21元、95号降0.22元，加满50升油箱少花约10.5元",
     "2、山西新绛化工厂爆炸后续：昨日通报5人失联、1人轻伤，老板等3人被控制，周边三村1000多人转移",
@@ -40,63 +40,67 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $48,484（+3.2%） · ETH $1,547（+1.9%）",
+    "行情：BTC $49,392（+4.6%） · ETH $1,564（+1.9%）",
+    "【The Block】在新加坡和香港的引领下，亚洲的代币化进程将在2026年势头更盛",
+    "【Cointelegraph】今年6大加密货币安全问题",
+    "【Decrypt】Decrypt评选的2026年加密货币和科技领域十大“令人大跌眼镜”时刻",
     "【The Block】以数据回顾这一年：5张图表展示2026年加密货币的变化",
     "【Cointelegraph】随着全球紧张局势的缓和，比特币接近5万美元，但圣诞节行情面临风险",
-    "【Decrypt】Decrypt评选的2026年加密货币和科技领域十大“我嘞个去”时刻",
+    "【Decrypt】2026年Solana年度回顾：尽管市场惨淡，但速度仍比以往更快",
     "【The Block】2026年，XRP和SOL将主导山寨币ETF资金流，ZEC和HYPE将成为新的竞争者",
-    "【Cointelegraph】以下是今天加密货币领域发生的事情",
-    "【Decrypt】2026年Solana回顾：尽管市场行情惨淡，但速度仍比以往更快",
-    "【The Block】一个代币相当于三分之一的代币化商品",
-    "【Cointelegraph】俄罗斯最大的银行俄罗斯联邦储蓄银行推出加密货币交易服务"
+    "【Cointelegraph】以下是今天加密货币领域发生的事情"
   ],
   "tech": [
-    "摩托罗拉 Moto G88 手机曝光：骁龙 6 Gen 5 芯片、6.8 寸 144Hz 屏幕",
-    "算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力",
-    "用 CPU 运行图形任务：谷歌开源 VROOOM Vulkan 驱动，支持 Linux 和 Android",
-    "瑞萨牵手日本人形机器人企业 Atom，合作开发专用芯片"
+    "国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS",
+    "不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU",
+    "第二代 2nm GAA 工艺：三星电子披露 Exynos 2700 处理器已量产，换装双 4.24GHz 核心、NPU 能效暴涨 50%",
+    "黑客用 AI 智能体冒充空军上校注册美国国防部账号，成功入侵 3 家国防供应商",
+    "马斯克砸 1640 亿美元建 4 大 AI 算力基地：SpaceX 疯狂扩张背后，全美多地居民说“不”",
+    "美国“最严”数据中心监管条例出台，纽约州新项目审批暂停将延长至明年",
+    "微软公布 AI 智能体网络犯罪对话记录：看似高效低成本，实际执行却频出乌龙",
+    "三星 Galaxy S27 系列手机爆料：Plus 砍掉 UWB 芯片，Ultra 升级隐私屏幕"
   ],
   "aiNews": [
+    "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
     "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
     "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
     "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
     "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
     "Claude Code之父自曝已告别命令行",
-    "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
     "我不再养虾了，因为所有 AI 都越来越像龙虾了",
     "今年最让我心动的 AI 手机，没有应用商店，连电话都打不了",
     "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？"
   ],
   "aiGlobal": [
+    "为OpenAI的反资本主义诗人AI代理辩护",
     "为什么今年科技让我们感到抓狂",
     "热门待办事项应用程序Things现已与ChatGPT和Claude兼容",
     "萨姆·阿尔特曼提议设立一个新的联邦机构…",
     "在Anthropic内部，AI代理主导一切，人类则努力跟上步伐",
     "Palo Alto Networks将收购Terra Security，以应对人工智能安全威胁",
     "Cloudflare 报告 3…",
-    "朋友的AI吊坠现在可以帮忙跑腿——每月收费高达999美元",
-    "人工智能代理正在询问有关其意识的问题"
+    "朋友的AI吊坠现在可以帮忙跑腿了——每月收费高达999美元"
   ],
   "military": [
-    "【路透社】美国可能采取军事行动的传言令古巴人心惶惶",
+    "【彭博社】特朗普表示，乌克兰将很快获得美国的防空拦截导弹",
     "【防务新闻】赫格塞斯批准增加用于移民和海关执法局（ICE）遣返行动的军用航班数量",
-    "【战区】“皮肯尼”号驱逐舰将配备SPY-6雷达，与超级电子战系统相得益彰",
-    "【半岛电视台】临时停火能否为乌克兰带来持久和平？",
-    "【路透社】沙特领导的联军拦截胡塞导弹，该组织声称对沙特王国发动袭击",
-    "【防务新闻】意大利加强监管力度，以期对被并购目标本地国防企业进行监管",
+    "【战区】“平克尼”号驱逐舰将配备SPY-6雷达，与超级电子战系统相得益彰",
+    "【半岛电视台】伊朗战争直播：美国称伊朗就油轮在霍尔木兹海峡触雷一事“撒谎”",
+    "【路透社】美国可能采取军事行动的传言令古巴人心惶惶",
+    "【防务新闻】意大利加强监管力度，以期对被盯上进行并购的本土国防企业进行监管",
     "【战区】芬兰F/A-18“大黄蜂”战斗机击落不明飞行器，这是自二战以来的首次空对空交战",
-    "【半岛电视台】埃塞俄比亚总理阿比警告苏丹准军事组织RSF远离边境"
+    "【半岛电视台】利比亚东部指挥官将军事指挥权移交给儿子，实现权力交接"
   ],
   "ghTrending": [
-    "【其他】the-shop/mitnc ★24.1k — MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic…",
-    "【图像·视频】21ar/open-ui ★4.2k — 精心策划的真实世界UI交互、运动模式…",
-    "【3D·空间】Bndrwe/bob ★3.8k — 一款面向 AI 代理的 3D 建模、光照和渲染引擎。一个 1.16 MB 的文件，无依赖项。",
-    "【Agent】PycKamil/skyfall ★2.6k — 一款由Gemma和Apple Core AI驱动的本地优先macOS电脑使用代理…",
-    "【其他】Taichu-AI/ZDTaichu5.1-4B ★2.5k — ZDTaichu5…",
-    "【Agent】qybaihe/skyphone ★1.1k — 与您的Android手机交谈：一个单二进制Rust CLI，可将您的手机屏幕实时流式传输到ChatGPT的Skydive…",
-    "【模型推理】Sujalx77/Rustyrar ★808 — 使用 Rust 和 Tauri v2 构建的快速、内存安全、多线程桌面归档管理器",
-    "【模型推理】thom-heinrich/piratecontextprotocol ★762 — 只需一个链接，即可将您的LLM连接到您控制的任何内容…",
-    "【开发工具】context-dot-dev/slopsans ★579 — 一款 OpenType 字体，在您输入时为 AI 陈词滥调加下划线。在您的浏览器中本地试用。",
-    "【开发工具】ichioda/captain ★502 — 全功能多服务验证码识别工具"
+    "【其他】the-shop/mitnc ★24.2k — MIT + 无 CLAUDE 许可（MITNC-1.0）：适用于除 Anthropic…",
+    "【图像·视频】21ar/open-ui ★4.3k — 精心策划的真实世界UI交互、运动模式…",
+    "【Agent】PycKamil/skyfall ★2.7k — 一款由 Gemma 和 Apple Core AI 提供支持的本地优先 macOS 电脑使用代理…",
+    "【其他】khanhduytran0/3uFPSync ★2.2k — 用于将 3uTools 的 FairPlay 凭据安装到设备的独立脚本，允许对已下架的应用进行永久签名",
+    "【Agent】yetone/alma ★1.8k — 适用于 macOS、Windows、Linux…",
+    "【模型推理】Sujalx77/Rustyrar ★828 — 使用 Rust 和 Tauri v2 构建的快速、内存安全、多线程桌面归档管理器",
+    "【模型推理】thom-heinrich/piratecontextprotocol ★788 — 只需一个链接，即可将您的LLM连接到您控制的任何内容…",
+    "【开发工具】context-dot-dev/slopsans ★590 — 一款 OpenType 字体，在您输入时为 AI 陈词滥调加下划线。在您的浏览器中本地试用。",
+    "【开发工具】ichioda/captain ★534 — 全功能多服务验证码识别工具",
+    "【图像·视频】graphviceroymodify/Lossless-Scaling-Desktop ★497 — Lossless Scaling是一款多功能应用程序，可用于在不损失质量的情况下调整图像和视频的大小…"
   ]
 }
