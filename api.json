@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-25T22:16:14.861Z",
+  "updated_at": "2026-12-26T01:01:29.372Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": false,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7382,
+  "height": 7342,
   "news": [
     "1、国内机票价格大跳水：武汉飞上海低至0.7折、约180元，多地热门航线不到原价两折",
     "2、泉州、西安、开封、徐州多地明确跨年夜不组织官方庆祝活动，出行前先看当地公告",
@@ -40,24 +40,25 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $50,100（+2.3%） · ETH $1,600（+2.5%）",
+    "行情：BTC $49,895（+1.0%） · ETH $1,588（+1.7%）",
     "【The Block】2026年加密货币的12大新闻：从比特币的熊市到Strategy的比特币抛售…",
     "【Cointelegraph】Lido运营商Launchnodes在发生安全漏洞后退出以太坊验证者",
     "【Decrypt】2026年十大最受追捧的加密货币项目",
-    "【The Block】2026年的加密货币衍生品交易所：清算与商业模式变革之年",
+    "【The Block】2026年的加密DAT：清算与商业模式变革之年",
     "【Cointelegraph】比特币已成为主流，但它还能保持革命性吗？",
-    "【Decrypt】2026年狗狗币大事记：狗狗币获得华尔街的认可——但也遭到冷遇",
+    "【Decrypt】2026年狗狗币大事记：狗狗币获得华尔街的认可，但也遭到冷遇",
     "【The Block】在新加坡和香港的引领下，亚洲的代币化推进将在2026年势头强劲",
     "【Cointelegraph】比特币触及5万美元，但Glassnode警告称市场可能尚未见底"
   ],
   "tech": [
+    "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
+    "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+    "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
     "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
     "三星推出《碧蓝幻想 Relink 无尽黄昏》限定联名存储硬件礼盒",
     "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
     "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”",
-    "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
-    "国家算力互联互通科研行业节点在成都启动建设，将实现科研算力资源跨区域、跨机构、跨架构高效互联",
-    "高通骁龙 7 Gen 6 芯片曝光：8 核方案、3.0GHz 主频"
+    "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢"
   ],
   "aiNews": [
     "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
@@ -71,35 +72,35 @@
     "我不再养虾了，因为所有 AI 都越来越像龙虾了"
   ],
   "aiGlobal": [
-    "为OpenAI的反资本主义诗人AI代理辩护",
+    "2026 年是人工智能减速成为现实的一年",
+    "为OpenAI的反资本主义诗人人工智能代理辩护",
     "为什么今年科技让我们感到抓狂",
     "热门待办事项应用程序Things现已与ChatGPT和Claude兼容",
     "萨姆·阿尔特曼提议设立一个新的联邦机构…",
-    "在Anthropic内部，AI代理大显身手，人类则努力跟上步伐",
-    "Palo Alto Networks将收购Terra Security，以应对人工智能安全威胁",
-    "Cloudflare 报告 3…",
-    "Friend的AI吊坠现在可以帮忙跑腿——每月只需999美元，价格惊人。"
+    "在Anthropic内部，AI代理主导一切，人类则努力跟上步伐",
+    "Palo Alto Networks将收购Terra Security以应对人工智能安全威胁",
+    "Cloudflare 报告 3…"
   ],
   "military": [
-    "【路透社】芬兰称其击落的物体很可能是俄罗斯巡航导弹",
-    "【防务新闻】赫格塞斯批准增加用于移民和海关执法局（ICE）遣返行动的军用航班数量",
+    "【路透社】芬兰称其击落的物体“很可能是”俄罗斯巡航导弹，并报告了新的领空侵犯事件",
+    "【防务新闻】黑格塞思批准增加用于移民和海关执法局（ICE）遣返行动的军用航班数量",
     "【战区】“平克尼”号驱逐舰将配备SPY-6雷达，与超级电子战系统相得益彰",
-    "【半岛电视台】随着圣诞停火结束，乌克兰人担心新一轮袭击",
-    "【防务新闻】意大利加强监管力度，以期对被并购目标本地国防公司进行监督",
+    "【半岛电视台】查尔斯国王在圣诞致辞中警告技术可能造成的危害",
+    "【防务新闻】意大利加强监管力度，以期对被并购目标本地国防公司进行监管",
     "【战区】芬兰F/A-18“大黄蜂”战斗机击落不明飞行器，这是自二战以来的首次空对空交战",
-    "【半岛电视台】特朗普再次威胁伊朗，2027年战争的前景如何？",
-    "【路透社】也门政府军方消息人士称，该船只在也门的拉斯伊萨港遭到袭击。"
+    "【半岛电视台】伊朗战争直播：空袭击中也门胡塞武装控制的拉斯伊萨港的船只",
+    "【路透社】苏丹军队与敌对的RSF在埃塞俄比亚边境附近交战"
   ],
   "ghTrending": [
-    "【其他】the-shop/mitnc ★24.7k — MIT + 无 CLAUDE 许可证 (MITNC-1.0)：适用于除 Anthropic…",
-    "【Agent】yetone/alma ★4.7k — 适用于 macOS、Windows、Linux…",
-    "【图像·视频】21ar/open-ui ★4.6k — 精心策划的真实世界UI交互、运动模式…",
-    "【Agent】PycKamil/skyfall ★2.9k — 一款由Gemma和Apple Core AI提供支持的本地优先macOS电脑使用代理…",
-    "【其他】fursonek/smooth ★2.4k — 一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
-    "【模型推理】Sujalx77/Rustyrar ★916 — 使用 Rust 和 Tauri v2 构建的快速、内存安全、多线程桌面归档管理器",
-    "【模型推理】thom-heinrich/piratecontextprotocol ★910 — 只需一个链接，即可将您的LLM连接到您控制的任何内容…",
-    "【3D·空间】ConnorAILaurent/PawMuse ★704 — 🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 ·…",
-    "【开发工具】context-dot-dev/slopsans ★641 — 一款 OpenType 字体，会在您输入时将 AI 陈词滥调加下划线。在您的浏览器中本地试用。",
-    "【3D·空间】cihataykas/talktofit-3d-exercises ★641 — 680个3D练习，涉及男性和女性身体，提供网页版、iPhone版和Android版播放器。"
+    "【Agent】yetone/alma ★4.9k — 适用于 macOS、Windows、Linux…",
+    "【图像·视频】21ar/open-ui ★4.6k — 精选的真实世界UI交互、动效模式…",
+    "【其他】fursonek/smooth ★2.8k — 一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
+    "【Agent】adaptyteam/paywall-expert ★1.2k — 用于付费墙和定价决策的 Claude Code 技能：发布、搁置或回滚，并附带资金支持。",
+    "【其他】whstudio123/ChipCell ★1.2k — 基于 ESP32-S31 的单芯片 LTE 基站…",
+    "【模型推理】thom-heinrich/piratecontextprotocol ★934 — 只需一个链接，即可将您的LLM连接到您控制的任何内容…",
+    "【模型推理】Sujalx77/Rustyrar ★924 — 使用 Rust 和 Tauri v2 构建的快速、内存安全、多线程桌面归档管理器",
+    "【3D·空间】ConnorAILaurent/PawMuse ★714 — 🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 ·…",
+    "【3D·空间】cihataykas/talktofit-3d-exercises ★691 — 680个3D练习，涉及男性和女性身体，提供网页版、iPhone版和Android版播放器。",
+    "【开发工具】context-dot-dev/slopsans ★648 — 一款 OpenType 字体，在您输入时为 AI 陈词滥调加下划线。在您的浏览器中本地试用。"
   ]
 }
