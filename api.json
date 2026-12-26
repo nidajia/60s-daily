@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-26T21:31:18.255Z",
+  "updated_at": "2026-12-26T23:31:13.718Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": false,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7396,
+  "height": 7444,
   "news": [
     "1、四川泸县16时58分发生4.5级地震：震源深10公里，中国地震局启动四级响应，暂无伤亡报告",
     "2、京冀首条跨省地铁22号线开通试运营，全长约78公里，燕郊到北京CBD约37分钟",
@@ -40,25 +40,25 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $49,179（-1.2%） · ETH $1,570（-1.0%）",
+    "行情：BTC $49,323（-1.0%） · ETH $1,578（-0.6%）",
     "【The Block】据《华尔街日报》报道，在另一个黑客组织窃取63亿美元之前，朝鲜黑客曾入侵过两名币安高管的电脑",
     "【Cointelegraph】美国加密货币监管：年度回顾与2027年面临的挑战",
     "【Decrypt】2026年XRP年度回顾：随着XRP跌破1美元，Ripple成为一家银行",
     "【The Block】链上数据显示，Coinbase因圣诞节黑客攻击损失8600万美元，超过上一季度的营业收入",
     "【Cointelegraph】欧盟MiCA加密货币登记册在推出2年后出现裂痕",
     "【Decrypt】2026年十大最受追捧的加密货币项目",
-    "【The Block】2026年加密货币的12大新闻：从比特币熊市到Strategy的比特币抛售…",
+    "【The Block】2026年加密货币的12大新闻：从比特币的熊市到Strategy的比特币抛售…",
     "【Cointelegraph】Lido运营商Launchnodes在发生安全漏洞后退出以太坊验证者"
   ],
   "tech": [
+    "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程，此前公司部分项目已有超 20% 代码为自动生成",
     "项目始于 1999 年：去中心化网络 Freenet 1.0 正式发布，用户共同贡献带宽、存储和计算能力",
     "天马宣布 AI 机器人智面屏 CES 2027 全球首发，适配头部曲面造型",
     "华硕 a 豆 microSD 存储卡 8GB 上市：读速 100MB/s，售 25.9 元",
     "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
     "2026 年科技圈荒诞事件盘点：Anthropic 与五角大楼冲突、OpenAI 智能体越狱、英伟达黄仁勋婚外情风波",
     "全球存储芯片价格今年暴涨 300%，高盛预估 2028 年将迎来拐点",
-    "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮",
-    "华为海思发布智能穿戴 RISC-V 芯片 Hi3322V：自研仿 3D GPU、支持星闪 2.0"
+    "四层 DRAM 与两层逻辑芯片垂直堆叠，新紫光集团智遨通全球首款 3D 近存大算力 GPGPU 芯片“天胜一号”点亮"
   ],
   "aiNews": [
     "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
@@ -74,7 +74,7 @@
   "aiGlobal": [
     "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
     "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
-    "2026 年是人工智能减速成为一种现象的年份",
+    "2026 年是“AI 减速”成为热门话题的一年",
     "为OpenAI的反资本主义诗人AI代理辩护",
     "为什么今年科技让我们感到抓狂",
     "热门待办事项应用Things现已与ChatGPT和Claude兼容",
@@ -83,24 +83,24 @@
   ],
   "military": [
     "【路透社】以色列军方称其袭击了真主党的参谋长",
-    "【防务新闻】随着对军事打击的担忧加剧，一艘美国海军舰艇在古巴附近被发现",
+    "【防务新闻】美国海军舰艇在古巴附近被发现，引发对军事打击的担忧加剧",
     "【战区】“平克尼”号驱逐舰将配备SPY-6雷达，与超级电子战系统相匹配",
-    "【半岛电视台】乌克兰指责俄罗斯向基辅发电厂发射朝鲜导弹",
-    "【路透社】利雅得两名妇女被拦截的胡塞导弹碎片击中身亡",
-    "【防务新闻】赫格塞斯批准增加用于移民和海关执法局（ICE）遣返行动的军用航班数量",
+    "【半岛电视台】波兰和芬兰报告俄罗斯军机再次侵犯领空",
+    "【路透社】利雅得两名妇女被拦截的胡塞导弹弹片击中身亡",
+    "【防务新闻】黑格塞思批准增加用于移民和海关执法局（ICE）遣返行动的军用航班数量",
     "【战区】芬兰F/A-18“大黄蜂”战斗机击落不明飞行器，这是自二战以来的首次空对空交战",
-    "【半岛电视台】也门战事加剧，导弹碎片在利雅得造成两名妇女死亡"
+    "【半岛电视台】乌克兰指责俄罗斯向基辅发电厂发射朝鲜导弹"
   ],
   "ghTrending": [
+    "【其他】fursonek/smooth ★6.1k — 一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
     "【Agent】yetone/alma ★6.1k — 适用于 macOS、Windows、Linux…",
-    "【其他】fursonek/smooth ★6k — 一款适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器，使用 Rust 编写",
-    "【图像·视频】21ar/open-ui ★5k — 精心策划的真实世界UI交互、动效模式…",
-    "【开发工具】anomalyco/bloodshot ★2.7k — 一部用鲜血写成的代码优先电影工作室",
-    "【Agent】context-dot-dev/blood-browser ★1.9k — 一款从零开始用 Blood 编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright…",
-    "【其他】whstudio123/ChipCell ★1.2k — 基于 ESP32-S3 的单芯片 LTE 基站…",
+    "【图像·视频】21ar/open-ui ★5k — 精选的真实UI交互、动效模式…",
+    "【开发工具】anomalyco/bloodshot ★2.9k — 一部用鲜血写成的代码优先电影工作室",
+    "【Agent】context-dot-dev/blood-browser ★2k — 一款从零开始用 Blood 编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright…",
+    "【其他】whstudio123/ChipCell ★1.2k — 基于 ESP32-S31 的单芯片 LTE 基站…",
     "【模型推理】thom-heinrich/piratecontextprotocol ★1.1k — 只需一个链接，即可将您的LLM连接到您控制的任何内容…",
-    "【模型推理】Sujalx77/Rustyrar ★987 — 使用 Rust 和 Tauri v2 构建的快速、内存安全、多线程桌面归档管理器",
-    "【3D·空间】cihataykas/talktofit-3d-exercises ★971 — 680个3D练习，涉及男性和女性身体，提供网页版、iPhone版和Android版播放器。",
+    "【模型推理】Sujalx77/Rustyrar ★990 — 使用 Rust 和 Tauri v2 构建的快速、内存安全、多线程桌面归档管理器",
+    "【3D·空间】cihataykas/talktofit-3d-exercises ★982 — 680个3D练习，涉及男性和女性身体，提供网页版、iPhone版和Android版播放器。",
     "【3D·空间】ConnorAILaurent/PawMuse ★801 — 🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 ·…"
   ]
 }
