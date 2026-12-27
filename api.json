@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-27T22:01:31.288Z",
+  "updated_at": "2026-12-27T22:16:33.901Z",
   "title": "60秒读懂世界",
   "source": "https://60s.timeand.cn/",
   "stale": true,
@@ -20,7 +20,7 @@
   "api3": "https://ghfast.top/https://raw.githubusercontent.com/nidajia/60s-daily/main/api.json",
   "raw": "https://raw.githubusercontent.com/nidajia/60s-daily/main/60s.png",
   "width": 1400,
-  "height": 7260,
+  "height": 7356,
   "news": [
     "1、四川泸县16时58分发生4.5级地震：震源深10公里，中国地震局启动四级响应，暂无伤亡报告",
     "2、京冀首条跨省地铁22号线开通试运营，全长约78公里，燕郊到北京CBD约37分钟",
@@ -40,15 +40,15 @@
   ],
   "finance": [],
   "crypto": [
-    "行情：BTC $49,650（+0.6%） · ETH $1,586（+0.5%）",
-    "【The Block】比特币挖矿难度下降5.9%，2026年将成为其有史以来第一个难度下降的年份",
-    "【Cointelegraph】100亿美元问题：2026年之后，加密货币在哪里才是安全的？",
-    "【Decrypt】2026年XRP年度回顾：Ripple成为银行，XRP跌破1美元",
-    "【The Block】比特币ETF在平安夜出现2.82亿美元反弹，而Zcash的基金则夺得头筹",
-    "【Cointelegraph】2026年，政府对比特币的采用伴随着高昂的代价",
-    "【Decrypt】2026年十大最受追捧的加密货币项目",
-    "【The Block】据《华尔街日报》报道，在另一个黑客组织窃取63亿美元之前，朝鲜黑客曾入侵过两名币安高管的电脑",
-    "【Cointelegraph】美国加密货币监管：年度回顾与2027年面临的挑战"
+    "行情：BTC $49,900（+1.2%） · ETH $1,595（+1.2%）",
+    "【The Block】Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+    "【Cointelegraph】The $10B question: Where is crypto safe after 2026?",
+    "【Decrypt】The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+    "【The Block】Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes…",
+    "【Cointelegraph】Bitcoin’s government adoption came with a hefty price tag in 2026",
+    "【Decrypt】The 10 Most-Hyped Crypto Projects of 2026",
+    "【The Block】North Korean hackers breached two Binance executives’ computers before separ…",
+    "【Cointelegraph】US crypto regulation: The year in review and what’s at stake in 2027"
   ],
   "tech": [
     "国内首台：海目星 Micro LED 晶圆无接触 EL 巨量检测设备发布，约 11 分钟全检单片 4 英寸晶圆",
@@ -72,35 +72,35 @@
     "我不再养虾了，因为所有 AI 都越来越像龙虾了"
   ],
   "aiGlobal": [
-    "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
-    "亚太地区在高度网络警备中迎来2026年年末",
-    "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
-    "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
-    "2026年是人工智能减速成为现实的一年",
-    "为OpenAI的反资本主义诗人人工智能代理辩护",
-    "为什么今年科技让我们感到抓狂",
-    "热门待办事项应用程序Things现已与ChatGPT和Claude兼容"
+    "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "Asia-Pacific ends 2026 on high cyber alert",
+    "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "Study finds AI chatbots abandon safe medical advice when users push back",
+    "2026 was the year AI pace-quitting became a thing",
+    "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "Why tech made us feel insane this year"
   ],
   "military": [
-    "【防务新闻】美国海军舰船在古巴附近被发现，引发对军事打击的担忧加剧",
-    "【战区】“平克尼”号驱逐舰将配备SPY-6雷达，与超级电子战系统相匹配",
-    "【半岛电视台】胡塞武装向也门塔伊兹发射14枚弹道导弹和无人机",
-    "【防务新闻】黑格塞思批准增加用于移民和海关执法局（ICE）遣返行动的军用航班数量",
-    "【战区】芬兰F/A-18“大黄蜂”战斗机击落不明飞行器，这是二战以来的首次空对空交战",
-    "【半岛电视台】战时预算导致伊朗工人面临失控的通货膨胀",
-    "【防务新闻】意大利加强监管力度，以期对被并购目标本地国防公司进行监管",
-    "【战区】第一批“欧洲战斗机”将是乌克兰空军的一大有力补充，但代价高昂"
+    "【防务新闻】US Navy ship spotted off Cuba as fears of military strike mount",
+    "【战区】USS Pinckney Getting SPY-6 Radar To Go With Its Super Electronic Warfare Sys…",
+    "【半岛电视台】Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+    "【防务新闻】Hegseth authorizes more military flights for ICE deportations",
+    "【战区】Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Air Engag…",
+    "【半岛电视台】Wartime budget leaves Iranian workers facing runaway inflation",
+    "【防务新闻】Italy flexes regulatory muscles in bid to keep tabs on local defense firms e…",
+    "【战区】Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s A…"
   ],
   "ghTrending": [
-    "【其他】fursonek/smooth ★8.5k — 一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
-    "【Agent】yetone/alma ★6.8k — 适用于 macOS、Windows、Linux…",
-    "【图像·视频】21ar/open-ui ★5.4k — 精心策划的真实世界UI交互、动效模式…",
-    "【开发工具】anomalyco/bloodshot ★4.4k — 一部用鲜血写成的代码优先电影工作室",
-    "【Agent】context-dot-dev/blood-browser ★3.2k — 一款从零开始用 Blood 编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright…",
-    "【图像·视频】ThornMinister31/Lossless-Scaling-Desktop ★1.6k — Lossless Scaling是一款多功能应用程序，可用于在不损失质量的情况下调整图像和视频的大小…",
-    "【其他】rysana-os/ftlc ★1.6k — FTLC 是一款 C 和 C++ 编译器",
-    "【3D·空间】cihataykas/talktofit-3d-exercises ★1.3k — 680个3D练习，涉及男性和女性身体，提供网页版、iPhone版和Android版播放器。",
-    "【模型推理】erfanzar/inferrax ★945 — 独立型除锈 + 除金属4…",
+    "【其他】fursonek/smooth ★8.6k — A bar, home panel, Start and window switcher for Windows 11…",
+    "【Agent】yetone/alma ★6.8k — AI agent harness and the GUI client for herdr on macOS…",
+    "【图像·视频】21ar/open-ui ★5.4k — A curated collection of real-world UI interactions…",
+    "【开发工具】anomalyco/bloodshot ★4.5k — A code-first film studio written in Blood",
+    "【Agent】context-dot-dev/blood-browser ★3.2k — A headless browser written from scratch in Blood: HTML…",
+    "【图像·视频】ThornMinister31/Lossless-Scaling-Desktop ★1.6k — Lossless Scaling is a versatile application for resizing image…",
+    "【其他】rysana-os/ftlc ★1.6k — FTLC is a C and C++ compiler",
+    "【3D·空间】cihataykas/talktofit-3d-exercises ★1.3k — 680 exercises in 3D on a male and a female body…",
+    "【模型推理】erfanzar/inferrax ★945 — Independent Rust + Metal 4…",
     "【3D·空间】ConnorAILaurent/PawMuse ★802 — 🐾 PawMuse 爪语 v2.2…"
   ]
 }
